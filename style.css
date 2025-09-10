@@ -61,10 +61,10 @@ body {
 
 .weather-hero {
   margin-top: 1rem;
-  background: rgba(255, 255, 255, 0.6); 
+  background: rgba(255, 255, 255); 
   padding: 1rem;
   border-radius: 1rem;
-  color: #fff;
+
   backdrop-filter: blur(8px); 
   -webkit-backdrop-filter: blur(8px); 
   color: #333;
