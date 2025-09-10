@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #222;
+  color: #fff;
+}
+
+/* App Container */
+.app {
+  text-align: center;
+  width: 100%;
+  max-width: 480px;
+  padding: 1rem;
+  position: relative;
+}
+
+/* Search */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 1rem;
+  border: none;
+  outline: none;
+}
+
+.search-box button {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 1rem;
+  background: #ff9800;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-box button:hover {
+  background: #e68900;
+}
+
+
+.weather-hero {
+  margin-top: 1rem;
+  background: rgba(255, 255, 255, 0.6); 
+  padding: 1rem;
+  border-radius: 1rem;
+  color: #fff;
+  backdrop-filter: blur(8px); 
+  -webkit-backdrop-filter: blur(8px); 
+  color: #333;
+}
+
+
+.weather-icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem auto;
+}
+
+.weather-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.weather-hero h2 {
+  font-size: 1.5rem;
+  margin-top: 0.3rem;
+}
+
+.weather-hero p {
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  text-transform: capitalize;
+}
+
+/* Info Card */
+.info-card {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  margin-top: 2rem;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.info-card p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+/* Backgrounds */
+body.sunny {
+  background: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+body.clouds {
+  background: url('https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+body.rain {
+  background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+body.snow {
+  background: url('https://images.unsplash.com/photo-1608889174118-4f38ebb9ba4a?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+body.thunderstorm {
+  background: url('https://images.unsplash.com/photo-1504386106331-3e4e71712b38?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+body.default {
+  background: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .weather-hero h1 {
+    font-size: 2.5rem;
+  }
+  .weather-icon {
+    width: 100px;
+    height: 100px;
+  }
+}
