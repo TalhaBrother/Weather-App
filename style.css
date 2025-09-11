@@ -17,6 +17,7 @@ body {
   align-items: center;
   background: #222;
   color: #fff;
+  padding: 0.5rem;
 }
 
 /* App Container */
@@ -101,6 +102,7 @@ body {
   border-radius: 1rem;
   padding: 1rem;
   box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  font-size: clamp(0.85rem, 2.2vw, 1rem);
 }
 
 .info-card p {
@@ -127,6 +129,17 @@ body.thunderstorm {
 body.default {
   background: url('https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
 }
+.info-card p {
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+}
+.weather-hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.weather-hero h2 {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+}
+
+
 
 /* Responsive */
 @media (max-width: 600px) {
@@ -138,3 +151,13 @@ body.default {
     height: 100px;
   }
 }
+@media (max-width: 400px) {
+  .search-box {
+    flex-direction: column;
+  }
+  .search-box input,
+  .search-box button {
+    width: 100%;
+  }
+}
+
